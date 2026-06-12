@@ -1,0 +1,6 @@
+{
+  "name": "Agrobangla Krishi Engine",
+  "description": "Elite localized Agricultural Recommendation Engine for high-yield, risk-mitigated farming in Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
